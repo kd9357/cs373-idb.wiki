@@ -11,8 +11,7 @@ If any main structure had to be the main structure for the relationships in this
 
 The first model that is in the database is the character model. This model describes a Character, or the role someone is playing in a certain Universe. The Character model can have, but does not have to include the following attributes
 
-* 'Origin' 
-* 'Members'
+* 'Origin'
 * 'Status'
 * 'Relatives'
 * 'Real Name'
