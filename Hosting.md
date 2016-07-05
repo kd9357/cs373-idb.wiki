@@ -12,16 +12,15 @@ From there, we started by going through
 
 
 our Wsgi File
-
-> /usr/bin/python
-> import sys
-> import logging
-> logging.basicConfig(stream=sys.stderr)
-> sys.path.insert(0,"/var/www/dc/")
-
-
-> from dc import app as application
-> application.secret_key = 'Add your secret key'
+'''python
+/usr/bin/python
+import sys
+import logging
+logging.basicConfig(stream=sys.stderr)
+sys.path.insert(0,"/var/www/dc/")
+from dc import app as application
+application.secret_key = 'Add your secret key'
+'''
 
 our __init__.py
 
