@@ -10,36 +10,39 @@ For now, the categories that you could choose from on the website are Creators, 
 
 #First example Call
 For the first example, this API call when responded will return the information about all articles or items in that specific category you have specified. Suppose that you wanted to get all of the characters that are currently displayed on the site, you would call  `GET https://dcdatabase.me/api/characters` and as a response you would receive back a json object that looks like this, for example
-''' 
 
-[
-            {
-                "name": "Bruce Wayne",
-                "alias": "Batman",
-                "image": "",
-                "alignment": "Good",
-                "affiliation": 6,
-                "creators": 2
-            },
+
+
+
+`[`
+            `{`
+                `"name": "Bruce Wayne",`
+                `"alias": "Batman",`
+                `"image": "",`
+                `"alignment": "Good",`
+                `"affiliation": 6,`
+                `"creators": 2`
+            `},`
             
-            {
-                "name": "Clark Joseph Kent",
-                "alias": "Superman",
-                "image": "",
-                "alignment": "Good",
-                "affiliation": 6,
-                "creators": 2
-            },
-            '''
-            {
-                "name": "Diana of Themyscira",
-                "alias": "Wonder Woman",
-                "image": "",
-                "alignment": "Good",
-                "affiliation": 1,
-                "creators": 2
-            }
-        ] 
+            `{`
+                `"name": "Clark Joseph Kent",`
+                `"alias": "Superman",`
+                `"image": "",`
+                `"alignment": "Good",`
+                `"affiliation": 6,`
+                `"creators": 2`
+            `},`
+            
+            `{`
+                `"name": "Diana of Themyscira",`
+                `"alias": "Wonder Woman",`
+                `"image": "",`
+                `"alignment": "Good",`
+                `"affiliation": 1,`
+                `"creators": 2`
+            `}`
+        `] `
+
 , where inside the json object is detailed information about each character inside of the database. The characters that are shown above are the same as those used in the static website we created for phase one.
 
 #Second example call
