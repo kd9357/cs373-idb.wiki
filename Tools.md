@@ -8,7 +8,7 @@ Our front end files are written in html, which is a standard mark up that is use
 #Back End
 
 ##Flask
-Our group used flask, a micro web framework written in python, to write and set up the web application. We used flask on digital ocean to connect our domain [our domain](https://dcdatabase.me) with the flask framework so that we could easily route and set up the web pages. 
+Our group used flask, a micro web framework written in python, to write and set up the web application. We used flask on digital ocean to connect [our domain](https://dcdatabase.me) with the flask framework so that we could easily route and set up the web pages. 
 ##SQLAlchemy
 We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. Example code using SQLAlchemy can be shown below
 
