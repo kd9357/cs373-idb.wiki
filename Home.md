@@ -1,4 +1,4 @@
-# Welcome to the DC COMIC WIKI!
+# Welcome to the DC COMIC DATABASE WIKI!
 
 
 ### Members:
