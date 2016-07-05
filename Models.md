@@ -2,8 +2,8 @@
 
 ![](http://yuml.me/cde13a20.png)
 
-##Staring Database Model
-Right now, as shown above, this model have a lot of overlapping between different structures, such as characters and movies, as certain movies have certain characters, etc. 
+##Starting Database Structures
+Right now, as shown above, this structure has a lot of overlapping between different models, such as characters and movies, as certain movies have certain characters, etc. 
 If any main structure had to be the main structure for the relationships in this database, it would have to be Creators, as most different types , such as Character or Movie, will have a Creator and as a result the two categories will be linked. But, our database has the characteristic that many of the models will rely and feed off of each other. For example, A creator will create Characters, which will appear in Comics, which take place in certain locations, which Teams live at that location, etc. This provides an interconnected model so that you could branch off the original item you were on in the database and reach others because they are connected by an attribute. But, not all models will have relationships with each other so this is not always possible. I will go over the main different models below.
 
 
