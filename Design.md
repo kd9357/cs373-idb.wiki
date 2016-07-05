@@ -63,7 +63,11 @@ The second type of call is very similar to the first, except that this time you 
 
 
 #Bad Call
-If you attempt to get something does not exist or have incorrectly attempted to call this , you will likely receive a 404 error or an empty json object that will signal that the call you have made is not correct.
+If you attempt to get something does not exist or have incorrectly attempted to call this , you will likely receive a 404 error or an empty json object that will signal that the call you have made is not correct. Right now, you will get this back
+> [
+
+>  
+> ]
 
 #Final Summary
 
