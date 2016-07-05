@@ -241,7 +241,7 @@ def test_character_1(self):
 Our group used Digital Ocean to host and manage the web application and its environments
 ##NameCheap
 Our group used NameCheap to acquire the domain by which the web application can be accessed
-#Aapiary.io
+#Apiary.io
 Our group used Apiary.io to write, design, prototype, and document the Restful API that we are likely going to implement during the second phase of this project
 ##Github
 Our group is using github as the main repository for the files of the project as will as the the place for accessing and storing other items, including this wiki.
