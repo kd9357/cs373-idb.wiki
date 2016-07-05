@@ -3,7 +3,7 @@
 #Part One: Finding a good starting place
 For the setting up Hosting, we mainly followed the two PDF's linked by Brandon Smith and Aseal Yousuf, which are [Smith Pdf](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-flask-application-on-an-ubuntu-vps) and [Yousuf Pdf](https://utexas.instructure.com/courses/1167842/files/39531511/download) respectively. 
 
-#Part Two: The actual website domain
+#Part Two: Our Group Website
 After that, before setting up the server, we first set up the domain using namecheap, which ended up being 
 [our website](https://dcdatabase.me) and set up the initial group account on digital ocean, a hosting website. Then, we connected our website to point to the digital ocean servers before starting the digital ocean setup.
 
