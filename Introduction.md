@@ -13,3 +13,8 @@ An example diagram is provided below
 # Use cases
 
 You are watching a new television show involving DC characters, and a new character is introduced. Maybe a character you know of appears but you forgot about them and you want to learn more about these characters. Then you can go to our database to see the prior history of the character and certain details about him ( Caution of spoilers). Suppose you are channel surfing, and you see a DC movie appear on the screen. With our database, you could look up the movie and see if there any prequels or sequels to the movie and general information about the movie, so you don't end up watching the movies out of order or be surprised by the type of movie. Our database also lists the information of all categories (Movies, Comics, Characters..) on a single page of each. So if you wanted to find a TV Show or Movie, you could scroll through the database until you see one that fits your liking.
+
+
+Example: If you wanted to find a new DC Show to watch, you could scroll through this page and find one
+
+![](http://i.imgur.com/EokLmy5.jpg)
