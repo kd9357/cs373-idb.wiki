@@ -13,7 +13,7 @@ From there, we started by going through
 
 our Wsgi File
 
-> #!/usr/bin/python
+> /usr/bin/python
 > import sys
 > import logging
 > logging.basicConfig(stream=sys.stderr)
