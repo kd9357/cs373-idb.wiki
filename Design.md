@@ -12,34 +12,35 @@ For now, the categories that you could choose from on the website are Creators, 
 For the first example, this API call when responded will return the information about all articles or items in that specific category you have specified. Suppose that you wanted to get all of the characters that are currently displayed on the site, you would call  `GET https://dcdatabase.me/api/characters` and as a response you would receive back a json object that looks like this, for example
 
 
-> [        {},
->             {
+>  [        
+>
+>              {
 >                 "name": "Bruce Wayne",
->                 "alias": "Batman",
->                 "image": "",
->                 "alignment": "Good",
->                 "affiliation": 6,
+>                  "alias": "Batman",
+>                  "image": "",
+>                  "alignment": "Good",
+>                  "affiliation": 6,
 >                 "creators": 2
 >             },
->             
->             {
->                 "name": "Clark Joseph Kent",
+>              
+>              {
+>                  "name": "Clark Joseph Kent",
 >                 "alias": "Superman",
 >                 "image": "",
->                 "alignment": "Good",
->                 "affiliation": 6,
->                 "creators": 2
->             },
->             
->             {
->                 "name": "Diana of Themyscira",
->                 "alias": "Wonder Woman",
->                 "image": "",
->                 "alignment": "Good",
->                 "affiliation": 1,
->                 "creators": 2
+>                  "alignment": "Good",
+>                  "affiliation": 6,
+>                  "creators": 2
+>              },
+>              
+>              {
+>                  "name": "Diana of Themyscira",
+>                  "alias": "Wonder Woman",
+>                  "image": "",
+>                  "alignment": "Good",
+>                  "affiliation": 1,
+>                  "creators": 2
 >             }
->         ]
+>          ]
 
 
 , where inside the json object is detailed information about each character inside of the database. The characters that are shown above are the same as those used in the static website we created for phase one.
@@ -47,7 +48,8 @@ For the first example, this API call when responded will return the information 
 #Second example call
 The second type of call is very similar to the first, except that this time you are getting detailed information about one item in a specific category, such as a certain character or certain movie. Suppose that you want to return all of the information about the creator Zach Snyder, you would use `GET https://dcdatabase.me/api/creators/Zach_Synder` and you would be back a json object with a single dictionary inside, that containing the information about Zach Synder (if it exists). It can be shown below
 
->    [ {},
+>    [ 
+>
 >          {
 >                 "name": "Bob Kane",
 >                 "occupation": "Writer",
@@ -56,6 +58,7 @@ The second type of call is very similar to the first, except that this time you 
 >                 "creations": 8
 >                 "first_publication": "New Adventure Comics Vol 1 26"
 >             }
+>
 >    ]
 
 
