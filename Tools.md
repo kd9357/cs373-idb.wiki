@@ -225,7 +225,7 @@ We used SQLAlchemy in our project as a SQL like structure in python, in order to
 ##Python
 Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly
 
-Example unit tests:
+Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests
 ```python
 def test_character_1(self):
 		c = Character.query.filter_by("Bruce Wayne")
