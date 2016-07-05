@@ -113,21 +113,21 @@ Where the primary key is the movie name or title. The movie model shares a many 
 ### Model Six: Creators
 The sixth model that is in the database is the Creator model. This model describes a Creator, or a person who was involving in the production or making of the five models above. These can range from directors of a movie to an inker of a  single comic book. The creators model can have , but is to limited to the following attributes
 
-'Pseudonyms'
-'Letterer'
-'Colourist'
-'Inker'
-'Real Name'
-'Editor'
-'Cover Artist'
-'Employers'
-'Penciler'
-'Date of Birth'
-'First publication'
-'Creations'
-'Gender'
-'Writer'
-'Job Titles'
+* 'Pseudonyms'
+* 'Letterer'
+* 'Colourist'
+* 'Inker'
+* 'Real Name'
+* 'Editor'
+* 'Cover Artist'
+* 'Employers'
+* 'Penciler'
+* 'Date of Birth'
+* 'First publication'
+* 'Creations'
+* 'Gender'
+* 'Writer'
+* 'Job Titles'
 
 Where the creators real name would be the primary key. Like stated in the above relationship descriptions, the creators share a many to many relationship with Shows, Movies, Characters, Teams, and Comics. 
 
