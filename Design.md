@@ -13,35 +13,9 @@ For the first example, this API call when responded will return the information 
 
 
 
-
-`[`
-            `{`
-                `"name": "Bruce Wayne",`
-                `"alias": "Batman",`
-                `"image": "",`
-                `"alignment": "Good",`
-                `"affiliation": 6,`
-                `"creators": 2`
-            `},`
-            
-            `{`
-                `"name": "Clark Joseph Kent",`
-                `"alias": "Superman",`
-                `"image": "",`
-                `"alignment": "Good",`
-                `"affiliation": 6,`
-                `"creators": 2`
-            `},`
-            
-            `{`
-                `"name": "Diana of Themyscira",`
-                `"alias": "Wonder Woman",`
-                `"image": "",`
-                `"alignment": "Good",`
-                `"affiliation": 1,`
-                `"creators": 2`
-            `}`
-        `] `
+```javascript
+[ { "name": "Bruce Wayne", "alias": "Batman", "image": "", "alignment": "Good", "affiliation": 6, "creators": 2 }, { "name": "Clark Joseph Kent", "alias": "Superman", "image": "", "alignment": "Good", "affiliation": 6, "creators": 2 }, { "name": "Diana of Themyscira", "alias": "Wonder Woman", "image": "", "alignment": "Good", "affiliation": 1, "creators": 2 } ]
+'''
 
 , where inside the json object is detailed information about each character inside of the database. The characters that are shown above are the same as those used in the static website we created for phase one.
 
