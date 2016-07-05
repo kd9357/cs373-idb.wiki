@@ -22,60 +22,60 @@ sys.path.insert(0,"/var/www/dc/")
 
 > from dc import app as application
 > application.secret_key = 'Add your secret key'
-
-our __init__.py
-'''python
-import os
-from flask import Flask, render_template, send_from_directory
-app = Flask(__name__)
-app._static_folder = "/var/www/dc/dc/static/"
-
-
-@app.route("/")
-def hello():
-    return render_template("index.html", title = 'DC Database')
-
-
-@app.route('/static/js/<path:path>')
-def send_js(path):
-    return send_from_directory('js', path)
-
-@app.route('/static/img/<path:path>')
-def send_img(path):
-    return send_from_directory('img', path)
-
-@app.route('/characters/<path:path>')
-def send_character(path):
-    return render_template('/characters/' + path)
-
-@app.route('/comics/<path:path>')
-def send_comic(path):
-    return render_template('/comics/' + path)
-
-@app.route('/creators/<path:path>')
-def send_creator(path):
-    return render_template('/creators/' + path)
-
-@app.route('/movies/<path:path>')
-def send_movie(path):
-    return render_template('/movies/' + path)
-
-@app.route('/shows/<path:path>')
-def send_show(path):
-    return render_template('/shows/' + path)
-
-@app.route('/teams/<path:path>')
-def send_team(path):
-    return render_template('/teams/' + path)
-
-@app.route('/<path:path>')
-def send_model(path):
-    return render_template('/' + path)
-
-
-if __name__ == "__main__":
-    app.run()
 '''
+our __init__.py
+
+> import os
+> from flask import Flask, render_template, send_from_directory
+> app = Flask(__name__)
+> app._static_folder = "/var/www/dc/dc/static/"
+
+
+> @app.route("/")
+> def hello():
+>     return render_template("index.html", title = 'DC Database')
+
+
+> @app.route('/static/js/<path:path>')
+> def send_js(path):
+>     return send_from_directory('js', path)
+
+> @app.route('/static/img/<path:path>')
+> def send_img(path):
+>     return send_from_directory('img', path)
+
+> @app.route('/characters/<path:path>')
+> def send_character(path):
+>     return render_template('/characters/' + path)
+
+> @app.route('/comics/<path:path>')
+> def send_comic(path):
+>     return render_template('/comics/' + path)
+
+> @app.route('/creators/<path:path>')
+> def send_creator(path):
+>     return render_template('/creators/' + path)
+
+> @app.route('/movies/<path:path>')
+> def send_movie(path):
+>     return render_template('/movies/' + path)
+
+> @app.route('/shows/<path:path>')
+> def send_show(path):
+>     return render_template('/shows/' + path)
+
+> @app.route('/teams/<path:path>')
+> def send_team(path):
+>     return render_template('/teams/' + path)
+
+> @app.route('/<path:path>')
+> def send_model(path):
+>     return render_template('/' + path)
+
+
+> if __name__ == "__main__":
+>     app.run()
+
 
 Apache Set Up:
 > <VirtualHost *:80>
