@@ -8,7 +8,7 @@ Comic books and the Superhero fictional genre has always been alive and well in 
 Our group made an easy to use website which contained the general (but sometimes specific) information and pages of various different characters, movies, teams, etc. that take place in the DC universe. With our website, we have easy to access pages which lead to characters, comics, etc. and provided general information about an item, so you can easily gain  summarized information about an item without needing a detailed background or history of the item. 
 An example diagram is provided below
 
-![](http://imgur.com/iiGTuy2)
+[[(http://imgur.com/iiGTuy2)]]
 
 # Use cases
 
