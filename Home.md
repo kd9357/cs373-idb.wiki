@@ -1,6 +1,6 @@
-Welcome to the DC COMIC WIKI!
+#### Welcome to the DC COMIC WIKI!
 
-Members:
+## Members:
 * Kevin Du
 * Darya Mylius
 * Kiankris Villagonzalo
