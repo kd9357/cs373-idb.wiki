@@ -47,14 +47,16 @@ For the first example, this API call when responded will return the information 
 
 #Second example call
 The second type of call is very similar to the first, except that this time you are getting detailed information about one item in a specific category, such as a certain character or certain movie. Suppose that you want to return all of the information about the creator Zach Snyder, you would use `GET https://dcdatabase.me/api/creators/Zach_Synder` and you would be back a json object with a single dictionary inside, that containing the information about Zach Synder (if it exists). It can be shown below
-`[ {`
+`
+[ {`
                 `"name": "Bob Kane",`
                 `"occupation": "Writer",`
                 `"birth_year": "October 24, 1915",`
                 `"birth_place": "New York City, New York, United States of America",`
                 `"creations": 8`
                 `"first_publication": "New Adventure Comics Vol 1 26"`
-            `} ]`
+            `} ]
+`
 
 #Bad Call
 If you attempt to get something does not exist or have incorrectly attempted to call this , you will likely receive a 404 error or an empty json object that will signal that the call you have made is not correct.
