@@ -16,6 +16,7 @@
 * [Part One](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-one-finding-a-good-starting-place)
 * [Part Two](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-two-our-group-website)
 * [Part Three](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-three-going-through-the-basic-template)
+* [Part Four](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-four-further-changes)
 
 [Introduction](https://github.com/kd9357/cs373-idb/wiki/Introduction)
 * [The Problem](https://github.com/kd9357/cs373-idb/wiki/Introduction#problem)
