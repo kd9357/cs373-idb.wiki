@@ -8,8 +8,12 @@
 * Brendon Rhodes
 * Andrew Turner
 
+#More Information About the Members
+[Can be found here](http://dcdatabase.me/about.html)
 
-[Website Link](http://dcdatabase.me/)
+
+#If you would like to visit the website from here
+[Please Click Here](http://dcdatabase.me/)
 
 
 
