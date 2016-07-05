@@ -30,7 +30,7 @@ For the first example, this API call when responded will return the information 
                 "affiliation": 6,
                 "creators": 2
             },
-            
+            '''
             {
                 "name": "Diana of Themyscira",
                 "alias": "Wonder Woman",
@@ -40,8 +40,6 @@ For the first example, this API call when responded will return the information 
                 "creators": 2
             }
         ] 
-
-'''
 , where inside the json object is detailed information about each character inside of the database. The characters that are shown above are the same as those used in the static website we created for phase one.
 
 #Second example call
