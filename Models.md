@@ -19,7 +19,6 @@ The first model that is in the database is the character model. This model descr
 * 'Current Alias'
 * 'Aliases'
 * 'Alignment'
-* 'Publication'
 * 'Creator'
 * 'Editor'
 * 'First Appearance'
@@ -47,7 +46,6 @@ The second model that is in the database is the comic model. This model describe
 * 'Universe'
 * 'Penciler'
 * 'First Appearance'
-* 'Identity'
 * 'Letterer'
 
 Where the primary key would be the title of the comic. 
