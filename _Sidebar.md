@@ -37,3 +37,4 @@
 [Tools](https://github.com/kd9357/cs373-idb/wiki/Tools)
 * [Front End](https://github.com/kd9357/cs373-idb/wiki/Tools#front-end)
 * [Back End](https://github.com/kd9357/cs373-idb/wiki/Tools#back-end)
+* [Other Tools](https://github.com/kd9357/cs373-idb/wiki/Tools#other)
