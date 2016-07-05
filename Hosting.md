@@ -1,14 +1,20 @@
 #How we set up the Hosting
 
 #Part One: Finding a good starting place
-For the setting up Hosting, we mainly followed the two PDF's provided by Brandon Smith and Aseal Yousuf, which are [Smith Pdf](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-flask-application-on-an-ubuntu-vps) and [Yousuf Pdf](https://utexas.instructure.com/courses/1167842/files/39531511/download) respectively. 
+For the setting up Hosting, we mainly followed the two PDF's linked by Brandon Smith and Aseal Yousuf, which are [Smith Pdf](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-flask-application-on-an-ubuntu-vps) and [Yousuf Pdf](https://utexas.instructure.com/courses/1167842/files/39531511/download) respectively. 
 
 #Part Two:The initial setup
 After that, before setting up the server, we first set up the domain using namecheap, which ended up being 
 [our website](https://dcdatabase.me) and set up the initial group account on digital ocean, a hosting website. Then, we connected our website to point to the digital ocean servers before starting the digital ocean setup.
 
 #Part Three: Details: Going through each instruction:
-From there, we started by going through
+From there, we started by going through the sections of the hosting guide. We made the server called GroupSix,
+which has the follow specifications
+
+| Memory       | Disk Size      | Server Location |    Server Type     |
+| ------------- |:-------------:| ---------------:|-------------------:|
+| 512MB         | 20 GB         |        NYC2     | Ubuntu 14.04.4 x64 |
+
 
 
 our Wsgi File
