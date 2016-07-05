@@ -10,7 +10,7 @@ For now, the categories that you could choose from on the website are Creators, 
 
 #First example Call
 For the first example, this API call when responded will return the information about all articles or items in that specific category you have specified. Suppose that you wanted to get all of the characters that are currently displayed on the site, you would call  `GET https://dcdatabase.me/api/characters` and as a response you would receive back a json object that looks like this, for example
- ` [\`
+`[`
             `{`
                 `"name": "Bruce Wayne",`
                 `"alias": "Batman",`
