@@ -1,15 +1,47 @@
-#Front End
-For the front end part of the 
+#Front End Tools
+##Bootstrap
+Bootstrap is a combination of javascript,html, and css code designed to help build front end or user end compontents. Our group used Bootstrap in our project to create the carousel as seen on the front page of the website, and to help create what is the user friendly page that is located on every page of our website.
+##Javascript
+Our group used javascript libraries, such as AngularJS and JQuery, to add dynamic or client side behavior to html pages. The libraries for javascript we used helped us create the html pages in a much simpilier and faster way then it would have using html.
+##HTML
+Our front end files are written in html, which is a standard mark up that is used to create web pages. This along with bootstrap and javascript help create the web page that the user will see.
 #Back End
 
+##Flask
+Our group used flask, a micro web framework written in python, to write and set up the web application. We used flask on digital ocean to connect our domain [our domain](https://dcdatabase.me) with the flask framework so that we could easily route and set up the web pages. 
+##SQLAlchemy
+We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. Example code using SQLAlchemy can be shown below
 
+```python
+  __tablename__ = 'characters'
+
+  id = Column(db.Integer, primary_key=True)
+  name = db.Column(db.String(50))
+  alias = db.Column(db.String(50))
+  image = db.Column(db.String(250))
+  alignment = db.Column(db.String(50))
+
+```
+##Python
+Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly
+
+Example unit tests:
+```python
+def test_character_1(self):
+		c = Character.query.filter_by("Bruce Wayne")
+		self.assertEqual (c.name, "Bruce Wayne")
+		self.assertEqual (c.alias, "Batman")
+		self.assertEqual (c.alignment, "Good")
+		self.assertEqual (c.creators, 2)
+		self.assertEqual (c.affiliation, 6)
+```
 
 #Other
 ##Digital Ocean
 Our group used Digital Ocean to host and manage the web application and its environments
 ##NameCheap
 Our group used NameCheap to acquire the domain by which the web application can be accessed
-##apiary.io
+#Aapiary.io
 Our group used Apiary.io to write, design, prototype, and document the Restful API that we are likely going to implement during the second phase of this project
 ##Github
 Our group is using github as the main repository for the files of the project as will as the the place for accessing and storing other items, including this wiki.
