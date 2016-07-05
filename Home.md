@@ -1,6 +1,6 @@
 # Welcome to the DC COMIC WIKI!
 
-[Go to Members](#members)
+
 ### Members:
 * Kevin Du
 * Darya Mylius
