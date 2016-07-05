@@ -1,5 +1,7 @@
 # Welcome to the DC COMIC WIKI!
 
+[Test](#Header2)
+
 ### Members:
 * Kevin Du
 * Darya Mylius
