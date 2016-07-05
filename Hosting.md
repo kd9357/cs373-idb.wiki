@@ -3,12 +3,12 @@
 #Part One: Finding a good starting place
 For the setting up Hosting, we mainly followed the two PDF's linked by Brandon Smith and Aseal Yousuf, which are [Smith Pdf](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-flask-application-on-an-ubuntu-vps) and [Yousuf Pdf](https://utexas.instructure.com/courses/1167842/files/39531511/download) respectively. 
 
-#Part Two:The initial setup
+#Part Two: The actual website domain
 After that, before setting up the server, we first set up the domain using namecheap, which ended up being 
 [our website](https://dcdatabase.me) and set up the initial group account on digital ocean, a hosting website. Then, we connected our website to point to the digital ocean servers before starting the digital ocean setup.
 
-#Part Three: Details: Going through each instruction:
-From there, we started by going through the sections of the hosting guide. We made the server called GroupSix,
+#Part Three: Going through the basic template
+From there, we started by going through the sections of the hosting guide. We made the droplet called GroupSix,
 which has the follow specifications
 
 | Memory       | Disk Size      | Server Location |    Server Type     |
@@ -16,6 +16,7 @@ which has the follow specifications
 | 512MB         | 20 GB         |        NYC2     | Ubuntu 14.04.4 x64 |
 
 
+Then, we followed the instructions and installed and made all items that were prequites in making a flask application, such as WSGI and the file structure. The WSGI file we provided for the site is provided below.
 
 our Wsgi File
 
@@ -28,8 +29,8 @@ sys.path.insert(0,"/var/www/dc/")
 from dc import app as application
 application.secret_key = 'Add your secret key'
 ```
+After that, we set up the initilization script for the flask application, which will set up and initialize the application. It can be shown below.
 
-our __init__.py
 ```python
  import os
  from flask import Flask, render_template, send_from_directory
@@ -82,6 +83,7 @@ our __init__.py
  if __name__ == "__main__":
      app.run()
 ```
+Finally, after more installations of required tools and file structure set up, we set-up the flask configuration as shown before
 
 Apache Set Up:
 ```html
@@ -103,6 +105,12 @@ Apache Set Up:
 		CustomLog ${APACHE_LOG_DIR}/access.log combined
  </VirtualHost>
 ```
+
+After that, we restarted apache2 to show the changes
+
+
+#Part Four: Further Changes
+
 
 
 
