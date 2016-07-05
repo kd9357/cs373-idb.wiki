@@ -47,6 +47,10 @@ After that, we set up the initilization script for the flask application, which 
  def send_js(path):
      return send_from_directory('js', path)
 
+ @app.route('/static/css/<path:path>')
+ def send_css(path):
+     return send_from_directory('css', path)
+
  @app.route('/static/img/<path:path>')
  def send_img(path):
      return send_from_directory('img', path)
@@ -110,7 +114,15 @@ After that, we restarted apache2 to show the changes
 
 
 #Part Four: Further Changes
+After everything is set up and the website is hosted we cloned this git repository onto the server and made symbolic links to the repo available so that integration with the server from each merge to master is easily accessible. I wrote a script that will auto update the repository every 5 minutes. It can be seen here:
 
+```python
+import os
+
+
+os.chdir("/home/gitrepo/cs373-idb/")
+os.system("git pull origin master")
+'''
 
 
 
