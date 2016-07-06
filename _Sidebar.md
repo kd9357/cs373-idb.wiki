@@ -1,7 +1,15 @@
 [Home](https://github.com/kd9357/cs373-idb/wiki/Home#)
+
 * [Go to Members](#members)
 * [Get More Information about members](#more-information-about-the-members)
 * [Our Website](https://github.com/kd9357/cs373-idb/wiki#if-you-would-like-to-visit-the-website-from-here)
+
+[Introduction](https://github.com/kd9357/cs373-idb/wiki/Introduction)
+
+* [The Problem](https://github.com/kd9357/cs373-idb/wiki/Introduction#problem)
+* [Our Fix](https://github.com/kd9357/cs373-idb/wiki/Introduction#what-we-did)
+* [Use Cases](https://github.com/kd9357/cs373-idb/wiki/Introduction#use-cases)
+
 
 [Design](https://github.com/kd9357/cs373-idb/wiki/Design#)
 
@@ -13,17 +21,15 @@
 * [Summary](https://github.com/kd9357/cs373-idb/wiki/Design#final-summary)
 
 [Hosting](https://github.com/kd9357/cs373-idb/wiki/Hosting#how-we-set-up-the-hosting)
+
 * [Part One](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-one-finding-a-good-starting-place)
 * [Part Two](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-two-our-group-website)
 * [Part Three](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-three-going-through-the-basic-template)
 * [Part Four](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-four-further-changes)
 
-[Introduction](https://github.com/kd9357/cs373-idb/wiki/Introduction)
-* [The Problem](https://github.com/kd9357/cs373-idb/wiki/Introduction#problem)
-* [Our Fix](https://github.com/kd9357/cs373-idb/wiki/Introduction#what-we-did)
-* [Use Cases](https://github.com/kd9357/cs373-idb/wiki/Introduction#use-cases)
 
 [Models](https://github.com/kd9357/cs373-idb/wiki/Models)
+
 * [UML Diagram](https://github.com/kd9357/cs373-idb/wiki/Models#uml-structure-of-the-model)
 * [Database Structure](https://github.com/kd9357/cs373-idb/wiki/Models#starting-database-structures)
 * [Character Model](https://github.com/kd9357/cs373-idb/wiki/Models#model-one-characters)
