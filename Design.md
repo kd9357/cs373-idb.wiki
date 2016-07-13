@@ -2,9 +2,10 @@
 
 In Phase two, our group began the process of implementing the restful API for our website. At the end, we managed to implement an API structure that is very familiar to the API structure that is used as the websites that already use API, which returns a json file of available information in our website and database.
 
+
 #How we got the data
 
-First and formost, the data from the api was gotten from the database that is used to store information for our website. The database, which is using sqlalchemy and postgresql as its bases, is described in other sections of this wiki. Then, with this database loaded and in place, we then begin the process of extracting the data for API usage. With the models.py class, which has the attributes and models for each model in our relations/database, we load each of tables and rows in the database into the model it belongs,parses each individual character into a character model, show into a show model, etc. An example of this is shown below, with each attribute loaded into the class it belongs
+First and for most, the data from the API was gotten from the database that is used to store information for our website. The database, which is using sqlalchemy and postgresql as its bases, is described in other sections of this wiki. Then, with this database loaded and in place, we then begin the process of extracting the data for API usage. With the models.py class, which has the attributes and models for each model in our relations/database, we load each of tables and rows in the database into the model it belongs,parses each individual character into a character model, show into a show model, etc. An example of this is shown below, with each attribute loaded into the class it belongs
 ```python
 class Character(db.Model, Base):
 
