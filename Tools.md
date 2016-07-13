@@ -1,7 +1,36 @@
 #Front End Tools
-##Bootstrap
+##Bootstrap and CSS
 Bootstrap is a combination of javascript,html, and css code designed to help build front end or user end compontents. Our group used Bootstrap in our project to create the carousel as seen on the front page of the website, and to help create what is the user friendly page that is located on every page of our website.
-pt we used helped us create the html pages in a much simpilier and faster way then it would have using html.
+pt we used helped us create the html pages in a much friendly and faster way then it would have using html.
+
+We also used css to help align the headers and titles on the webpage. This is used to present the document or page in a better layout
+```CSS
+.chara-header img{
+	margin-top:40px;
+  	text-align: center;
+    border: 10px solid black;
+}
+
+.chara-header .chara-name{
+    margin-top:40px;
+    text-align:left;
+    font-size: 40px;
+    font-weight: 700px;
+}
+.chara-header .panel-heading{
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 700px;
+}
+
+.chara-header .panel p{
+    margin-left: 15px;
+    font-size: 15px;
+}
+```
+
+Then, for bootstrap we use the following bootstrap for most of the sites can be found in cs373-idb/blob/webbranch/models/js/bootstrap.min.js .
+
 ##HTML and Javascript
 Our front end files were written in a contribution of html and angular JS. In order to do this , we have a static html format that each page will follow, but then each of the pages will have specific information that is loaded into the pages using angulasJS. An example is shown below
 ```HTML
