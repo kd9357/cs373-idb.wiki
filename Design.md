@@ -109,15 +109,17 @@ There is currentally six pages on the database for each model, shows, characters
 The second type of call is very similar to the first, except that this time you are getting detailed information about one item in a specific category, such as a certain character or certain movie. Suppose that you want to get the information in a readable format for the 2004 batman television show, then you would go to 
 dcdatabase.me/Batman_(2004_TV_Series) and you would receive information very similiar to the format described below
 
-> {
->     "creators": "[u'Michael Goguen', u'Jeff Matsuda', u'Glen Murakami', u'Alan Burnett']", 
->     "featured_characters": "[u'Batman']", 
->     "first_air_date": "September 11 2004", 
->     "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/7/7e/Batman_animated_series_2004.jpg/revision/latest?cb=20060510203135", 
->     "last_air_date": "March 8 2008", 
->     "running_time": "20 minutes", 
->     "title": "Batman (2004 TV Series)"
->   }
+ ```json
+ {
+     "creators": "[u'Michael Goguen', u'Jeff Matsuda', u'Glen Murakami', u'Alan Burnett']", 
+     "featured_characters": "[u'Batman']", 
+    "first_air_date": "September 11 2004", 
+    "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/7/7e/Batman_animated_series_2004.jpg/revision/latest?cb=20060510203135", 
+  "last_air_date": "March 8 2008", 
+     "running_time": "20 minutes", 
+     "title": "Batman (2004 TV Series)"
+   }
+ ```
 
 This data will be the same as the data from the same as the data from the full categories page, except this time it return data from only a singular source, so you can pull specific data if needed.
 
