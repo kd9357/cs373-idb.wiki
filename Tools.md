@@ -68,7 +68,7 @@ def index():
   return send_file('index.html')
 ```
 ##SQLAlchemy and postgresql
-We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. In order to use sql alchemy, first we had to create the database. Using a user called postgres on the server, we then created a database called dcdatabase on the server. We then created a public schema for the database. Then, using python, we crate all of the tables and attributes in the database
+We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. In order to use sql alchemy, first we had to create the database. Using a user called postgres on the server, we then created a database called dcdatabase on the server. We then created a public schema for the database. Then, using python, we crate all of the tables and attributes in the database. This is run when we parse the api and populate the database located on the digital ocean server.
 ```python
 engine = create_engine('postgresql://postgres:psql@localhost:5432/dcdatabase')
 metadata = MetaData()
