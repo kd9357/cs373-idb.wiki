@@ -76,7 +76,7 @@ comics = Table('comics',metadata,
 	Column('title',String,primary_key=True),
 	Column('image',String),
 	Column('locations',postgresql.ARRAY(String)),
-	Column('release_date',String),
+	Column('release_date',String),```
 	Column('featured_characters',postgresql.ARRAY(String)),
 	Column('creators',postgresql.ARRAY(String)),schema=None
 	)
@@ -171,7 +171,26 @@ Example unit tests: Checks to see if the database stores the correct information
 
 ###API to database
 We also used python as the main parser for getting all of the information for the api calls. 
-Using python, we got the data from the API's we were acquiring the information for. Then, we parsed the json file that results into a readable format. We then went through the data in the that json file and parsed the data based on revelant catagories that we could get. Because the API call that we got the information for had stored some of the vital information in an unparsed html format inside of the json file, we first had to parse that html file. Then, we get the relevant information in that file and store that inside of a dictionary that will mock a creation of a table of the database. Once the file has been completely parsed and all of the relevant information is stored, we then store the data inside of the database created by sqlalchemy based on the primary key or title of each. After, we end the connection.
+Using python, we got the data from the API's we were acquiring the information for. Then, we parsed the json file that results into a readable format. We then went through the data in the that json file and parsed the data based on revelant catagories that we could get. Because the API call that we got the information for had stored some of the vital information in an unparsed html format inside of the json file, we first had to parse that html file. Then, we get the relevant information in that file and store that inside of a dictionary that will mock a creation of a table of the database. Once the file has been completely parsed and all of the relevant information is stored, we then store the data inside of the database created by sqlalchemy based on the primary key or title of each. After, we end the connection. The calls are run inside a method, which also uses threading in order to load the API data and then parse the data in a faster time, so it can do both concurrently.
+
+An example connection to another api is shown below
+```python
+def tried(url,id):
+	try:
+		response = urlopen(url) 
+		data = json.loads(response.read().decode("utf-8"))
+		datas[id] = data 
+		return data
+	except:
+		pass
+```
+
+Where the url is the url of the API call, id is the article id, and the data is stored in a structure for future use.
+and example threading
+```python
+_thread.start_new_thread(read_url, (url,))
+```
+where it creates a new thread to read the data from the url and store it for future use
 #Other
 ##Digital Ocean
 Our group used Digital Ocean to host and manage the web application and its environments. 
