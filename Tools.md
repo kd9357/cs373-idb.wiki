@@ -57,7 +57,7 @@ or an of a category page
 @app_instance.route('/api/teams', methods=['GET'])
 def get_teams(page=1):
     request = Teams.query.paginate(page=page, per_page=25)
-    teams = request.items
+    teams = request.itemson digital ocean.
     return jsonify({'teams':[team.to_json() for team in teams]})
 ```
 
@@ -144,6 +144,14 @@ ins = comics.insert().values(title=database.get('Title'), image=database.get('Pi
 ```
 
 After this , the database which we created will then be populated with six different table, each of which contain many rows of attributes based a primary key title.
+
+###How to access the database inside of the server
+In order to access the database inside of the server, first you have to change user to postgres. Then, inside of postgres, you then access the database using
+*  psql dcdatabase
+which will then give you access to the database. 
+Then, you can get any of the six models inside of the database using
+> select * from {categories};
+Which return the table for that character.
 
 ##Python
 Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, App.py, and the parser which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly.  We will go into detail for each below
