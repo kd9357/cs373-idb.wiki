@@ -308,8 +308,8 @@ Our group used NameCheap to acquire the domain by which the web application can 
 #Apiary.io
 Our group used Apiary.io to write, design, prototype, and document the Restful API that we are likely going to implement during the second phase of this project
 ##Github
-Our group is using github as the main repository for the files of the project as will as the the place for accessing and storing other items, including this wiki.
+Our group is using github as the main repository for the files of the project as will as the the place for accessing and storing other items, including this wiki. We also used github to make different branches so that each user working on the project could work on many different issues at once, on local repos or the github branch repo, and then merge the conflict together. 
 ##DC wikia
-[Link to wikia](http://dc.wikia.com/wiki/DC_Comics_Database) is the site that we retrieve the information for our database from by using API calls. 
+[Link to wikia](http://dc.wikia.com/wiki/DC_Comics_Database) is the site that we retrieve the information for our database from by using API calls and then by parsing those api calls.
 ##Slack 
 Used by our group to communicate details about the project, such as what needs to be implemented and what needs to be fixed. 
