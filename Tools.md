@@ -154,60 +154,29 @@ Example web page using bootstrap, HTML, and javascript
 Our group used flask, a micro web framework written in python, to write and set up the web application. We used flask on digital ocean to connect [our domain](https://dcdatabase.me) with the flask framework so that we could easily route and set up the web pages. 
 Example routing
 ```python
- import os
- from flask import Flask, render_template, send_from_directory
- app = Flask(__name__)
- app._static_folder = "/var/www/dc/dc/static/"
+ @app.route('/', defaults={'path':''})
+@app.route('/<path:path>')
+def index(**kwargs):
+    return send_file('index.html')
 
+#Define API endpoints
+#Map classes to API endpoints
+api.add_resource(CharacterList, '/characters.json')
+api.add_resource(TeamsList, '/teams.json')
+api.add_resource(ShowsList, '/shows.json')
+api.add_resource(MoviesList, '/movies.json')
+api.add_resource(ComicsList, '/comics.json')
+api.add_resource(CreatorsList, '/creators.json')
+api.add_resource(CharacterUpdate, '/characters/<string:id>.json')
+api.add_resource(TeamsUpdate, '/teams/<string:id>.json')
+api.add_resource(ShowsUpdate, '/shows/<string:id>.json')
+api.add_resource(MoviesUpdate, '/movies/<string:id>.json')
+api.add_resource(ComicsUpdate, '/comics/<string:id>.json')
+api.add_resource(CreatorsUpdate, '/creators/<string:id>.json')
 
- @app.route("/")
- def hello():
-    return render_template("index.html", title = 'DC Database')
+if __name__ == "__main__":
+    app.run()
 
-
- @app.route('/static/js/<path:path>')
- def send_js(path):
-     return send_from_directory('js', path)
-
- @app.route('/static/css/<path:path>')
- def send_css(path):
-     return send_from_directory('css', path)
-
- @app.route('/static/img/<path:path>')
- def send_img(path):
-     return send_from_directory('img', path)
-
- @app.route('/characters/<path:path>')
- def send_character(path):
-     return render_template('/characters/' + path)
-
- @app.route('/comics/<path:path>')
- def send_comic(path):
-     return render_template('/comics/' + path)
-
- @app.route('/creators/<path:path>')
- def send_creator(path):
-     return render_template('/creators/' + path)
-
- @app.route('/movies/<path:path>')
- def send_movie(path):
-     return render_template('/movies/' + path)
-
- @app.route('/shows/<path:path>')
- def send_show(path):
-     return render_template('/shows/' + path)
-
- @app.route('/teams/<path:path>')
- def send_team(path):
-     return render_template('/teams/' + path)
-
- @app.route('/<path:path>')
- def send_model(path):
-     return render_template('/' + path)
-
-
- if __name__ == "__main__":
-     app.run()
 ```
 ##SQLAlchemy and postgresql
 We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. In order to use sql alchemy, first we had to create the database. Using a user called postgres on the server, we then created a database called dcdatabase on the server. We then created a public schema for the database. Then, using python, we crate all of the tables and attributes in the database
