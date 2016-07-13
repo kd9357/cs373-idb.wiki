@@ -14,7 +14,7 @@ Example web page using bootstrap, HTML, and javascript
 
 ##Flask
 Our group used flask, a micro web framework written in python, to write and set up the web application. We used flask on digital ocean to connect [our domain](https://dcdatabase.me) with the flask framework so that we could easily route and set up the web pages. 
-Example routing
+Example routing for API in app.py
 ```python
  @app.route('/', defaults={'path':''})
 @app.route('/<path:path>')
@@ -39,6 +39,33 @@ api.add_resource(CreatorsUpdate, '/creators/<string:id>.json')
 if __name__ == "__main__":
     app.run()
 
+```
+
+We also added routing for individual pages, categories pages, and other pages that might be of use inside of dcdatabase.py
+An example of a specific character
+```python
+@app_instance.route('/api/characters/<int:id>', methods=['GET'])
+def get_character(id):
+  request = Character.query.filter_by(id=id).first()
+  if request is None:
+    abort(404)
+  return jsonify(request.to_json(list_view=True))
+```
+or an of a category page
+```python
+@app_instance.route('/api/teams/<int:page>', methods=['GET'])
+@app_instance.route('/api/teams', methods=['GET'])
+def get_teams(page=1):
+    request = Teams.query.paginate(page=page, per_page=25)
+    teams = request.items
+    return jsonify({'teams':[team.to_json() for team in teams]})
+```
+
+Then, the index page for the front of the site can be routed like this also inside dcdatabase.py
+```python
+@app_instance.route('/', methods=['GET'])
+def index():
+  return send_file('index.html')
 ```
 ##SQLAlchemy and postgresql
 We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. In order to use sql alchemy, first we had to create the database. Using a user called postgres on the server, we then created a database called dcdatabase on the server. We then created a public schema for the database. Then, using python, we crate all of the tables and attributes in the database
