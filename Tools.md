@@ -119,9 +119,12 @@ ins = comics.insert().values(title=database.get('Title'), image=database.get('Pi
 After this , the database which we created will then be populated with six different table, each of which contain many rows of attributes based a primary key title.
 
 ##Python
-Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, App.py, and the parser which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly
+Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, App.py, and the parser which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly.  We will go into detail for each below
 
-Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests
+In unit tests, we used python and sqlalchemy/postgresql in order to test to see that the database populated its values with the correct values. An example is shown below
+
+###Unit Tests
+Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests, by querying the database and seeing that the information stored is correct
 ```python
 
     def test_character_1(self):
@@ -138,9 +141,13 @@ Example unit tests: Checks to see if the database stores the correct information
             'Club of Heroes', 'formerly White Lantern Corps', 'Sinestro Corps'])
 ```
 
+
+###API to database
+We also used python as the main parser for getting all of the information for the api calls. 
+Using python, we got the data from the API's we were acquiring the information for. Then, we parsed the json file that results into a readable format. We then went through the data in the that json file and parsed the data based on revelant catagories that we could get. Because the API call that we got the information for had stored some of the vital information in an unparsed html format inside of the json file, we first had to parse that html file. Then, we get the relevant information in that file and store that inside of a dictionary that will mock a creation of a table of the database. Once the file has been completely parsed and all of the relevant information is stored, we then store the data inside of the database created by sqlalchemy based on the primary key or title of each. After, we end the connection.
 #Other
 ##Digital Ocean
-Our group used Digital Ocean to host and manage the web application and its environments
+Our group used Digital Ocean to host and manage the web application and its environments. 
 ##NameCheap
 Our group used NameCheap to acquire the domain by which the web application can be accessed
 #Apiary.io
