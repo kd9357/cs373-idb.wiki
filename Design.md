@@ -1,6 +1,6 @@
 #Phase Two Restful API
 
-In Phase two, our group began the process of implementing the restful API for our website. At the end, we managed to implement an API structure that is very familiar to the API structure that is used as the websites that already use API.
+In Phase two, our group began the process of implementing the restful API for our website. At the end, we managed to implement an API structure that is very familiar to the API structure that is used as the websites that already use API, which returns a json file of available information in our website and database.
 
 #How we got the data
 
