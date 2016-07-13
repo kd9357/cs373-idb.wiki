@@ -71,34 +71,123 @@ For the first example, this API call when responded will return the information 
 
 
  ```json
- [
-   {
-     "creators": null, 
-     "featured_characters": "[u'Stephen Amell']", 
-     "first_air_date": "October 10 2012", 
-     "image": "http://vignette3.wikia.nocookie.net/video151/images/9/95/Arrow_Fan_Brain_-_Blind_Spot_Trivia/revision/latest?cb=20140123200110", 
-     "last_air_date": null, 
-     "running_time": null, 
-     "title": "Arrow (TV Series)"
-   }, 
-   {
-     "creators": "[u'Greg Berlanti']", 
-     "featured_characters": "[u'Flash']", 
-     "first_air_date": "October 7th 2014", 
-     "image": "http://vignette3.wikia.nocookie.net/video151/images/e/e4/The_Flash_-_SDCC_Fan_Reaction/revision/latest?cb=20140724180018", 
-     "last_air_date": null, 
-     "running_time": null, 
-     "title": "The Flash (2014 TV Series)"
-   }, 
-   {
-     "creators": "[u'Sam Register', u'Glen Murakami', u'Warner Bros. Entertainment', u'Inc.', u'Sander Schwartz']", 
-     "featured_characters": "[u'Unknown']", 
-     "first_air_date": "July 19 2003", 
-     "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/f/fe/Teen_Titans_animated_1.JPG/revision/latest?cb=20060326050526", 
-     "last_air_date": "January 16 2006", 
-     "running_time": "22 min.", 
-     "title": "Teen Titans (TV Series)"
-   }, 
+{
+    "affiliation": [
+      "Batman Family", 
+      "Justice League", 
+      "Batman Incorporated", 
+      "Outsiders", 
+      "Wayne Enterprises", 
+      "Club of Heroes", 
+      "formerly White Lantern Corps", 
+      "Sinestro Corps"
+    ], 
+    "aliases": [
+      "Batman", 
+      "Insider", 
+      "Matches Malone", 
+      "Robin"
+    ], 
+    "alignment": "Good", 
+    "creators": [
+      "Bob Kane", 
+      "Bill Finger"
+    ], 
+    "debut": "1986", 
+    "gender": "Male", 
+    "identity": "Secret Identity", 
+    "image": "http://vignette4.wikia.nocookie.net/marvel_dc/images/3/33/Batman_002.jpg/revision/latest?cb=20130412165015", 
+    "real_name": "Bruce Wayne", 
+    "title": "Batman (Bruce Wayne)", 
+    "universes": [
+      "New Earth"
+    ]
+  }, 
+  {
+    "affiliation": [
+      "Justice League", 
+      "Flash Family", 
+      "formerly Blue Lantern Corps", 
+      "White Lantern Corps"
+    ], 
+    "aliases": [
+      "The Flash", 
+      "Black Flash", 
+      "Parallax"
+    ], 
+    "alignment": "Good", 
+    "creators": [
+      "Carmine Infantino", 
+      "Robert Kanigher"
+    ], 
+    "debut": "1956", 
+    "gender": "Male", 
+    "identity": "Secret Identity", 
+    "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/4/42/Flash_0001.jpg/revision/latest?cb=20120215162610", 
+    "real_name": "Bartholomew Henry \"Barry\" Allen", 
+    "title": "Flash (Barry Allen)", 
+    "universes": [
+      "Earth-One", 
+      "New Earth"
+    ]
+  }, 
+  {
+    "affiliation": [
+      "Flash Family", 
+      "Justice League of America", 
+      "Titans", 
+      "formerly Teen Titans"
+    ], 
+    "aliases": [
+      "The Flash", 
+      "Kid Flash", 
+      "Kid Lantern", 
+      "Professor Zoom"
+    ], 
+    "alignment": "Good", 
+    "creators": [
+      "Carmine Infantino", 
+      "John Broome"
+    ], 
+    "debut": "1960", 
+    "gender": "Male", 
+    "identity": "Secret Identity", 
+    "image": "http://vignette3.wikia.nocookie.net/marvel_dc/images/b/bd/Flash_Wally_West_0001.jpg/revision/latest?cb=20130711160534", 
+    "real_name": "Wallace Rudolph \"Wally\" West", 
+    "title": "Flash (Wally West)", 
+    "universes": [
+      "Earth-One", 
+      "New Earth", 
+      "Prime Earth"
+    ]
+  }, 
+  {
+    "affiliation": [
+      "Teen Titans", 
+      "formerly Sentinels of Magic", 
+      "New Teen Titans"
+    ], 
+    "aliases": [
+      "Raven", 
+      "Pride", 
+      "Rachel Roth"
+    ], 
+    "alignment": "Good", 
+    "creators": [
+      "George P\u00e9rez", 
+      "Marv Wolfman"
+    ], 
+    "debut": "1980", 
+    "gender": "Female", 
+    "identity": "Secret Identity", 
+    "image": "http://vignette3.wikia.nocookie.net/marvel_dc/images/f/f3/Raven_003.jpg/revision/latest?cb=20160207201744", 
+    "real_name": "Raven", 
+    "title": "Raven (New Earth)", 
+    "universes": [
+      "Earth-One", 
+      "New Earth"
+    ]
+  }
  .... ]
  ```
 
@@ -110,15 +199,56 @@ The second type of call is very similar to the first, except that this time you 
 dcdatabase.me/Batman_(2004_TV_Series) and you would receive information very similiar to the format described below
 
  ```json
+[
  {
-     "creators": "[u'Michael Goguen', u'Jeff Matsuda', u'Glen Murakami', u'Alan Burnett']", 
-     "featured_characters": "[u'Batman']", 
-    "first_air_date": "September 11 2004", 
-    "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/7/7e/Batman_animated_series_2004.jpg/revision/latest?cb=20060510203135", 
-  "last_air_date": "March 8 2008", 
-     "running_time": "20 minutes", 
-     "title": "Batman (2004 TV Series)"
-   }
+    "affiliation": [
+      "Batman Inc.", 
+      "Justice League", 
+      "Justice League International"
+    ], 
+    "aliases": [
+      "Batman", 
+      "Jack Shaw", 
+      "Matches Malone"
+    ], 
+    "alignment": "Good", 
+    "creators": [
+      "Bill Finger", 
+      "Bob Kane"
+    ], 
+    "debut": "2011", 
+    "gender": "Male", 
+    "identity": "Secret Identity", 
+    "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/a/a6/Batman_Vol_2_2_Variant_Textless.jpg/revision/latest?cb=20120228075313", 
+    "real_name": "Bruce Wayne", 
+    "title": "Bruce Wayne (Prime Earth)", 
+    "universes": [
+      "Prime Earth"
+    ]
+  }, 
+  {
+    "affiliation": null, 
+    "aliases": [
+      "Fish Mooney", 
+      "Andraste", 
+      "Subject 13", 
+      "Reanimate Test Case #13"
+    ], 
+    "alignment": "Bad", 
+    "creators": [
+      "Bruno Heller"
+    ], 
+    "debut": "2014", 
+    "gender": "Female", 
+    "identity": "Public Identity", 
+    "image": "http://vignette3.wikia.nocookie.net/marvel_dc/images/c/c5/Fish_Mooney_%28Gotham%29.jpg/revision/latest?cb=20140922213757", 
+    "real_name": "Maria Mercedes Mooney", 
+    "title": "Maria Mooney (Gotham)", 
+    "universes": [
+      "Gotham (TV Series)"
+    ]
+  }
+]
  ```
 
 This data will be the same as the data from the same as the data from the full categories page, except this time it return data from only a singular source, so you can pull specific data if needed.
