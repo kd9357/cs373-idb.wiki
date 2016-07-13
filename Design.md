@@ -64,11 +64,7 @@ class CharacterList(Resource):
         results = jsonify({'Characters':char_scheme.data})
         return results
 ```
-#How the API will work
 
-As of now, we have set up the structure so that there are two types of API calls you could make in the future to our database, `GET https://dcdatabase.me/api/{category}` and ` GET https://dcdatabase.me/api/{category}/{name}`, with the second link being the direct link to the website. When you call these directly, you will get back a json dictionary object that contains the relevant information that was requested.
-
-For now, the categories that you could choose from on the website are Creators, Movies, Shows, Comics, Characters, and Teams, while the name would be the specific name for a character
 
 #First example Call
 For the first example, this API call when responded will return the information about all articles or items in that specific category you have specified. Suppose that you wanted to get all of the television shows that are currently displayed on the site, you would go to https://dcdatabase.me/shows and as a response you would receive back a json object that looks like this, for example
