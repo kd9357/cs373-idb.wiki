@@ -205,7 +205,7 @@ _thread.start_new_thread(read_url, (url,))
 where it creates a new thread to read the data from the url and store it for future use
 #Other
 ##Digital Ocean
-Our group used Digital Ocean to host and manage the web application and its environments. 
+Our group used Digital Ocean to host and manage the web application and its environments. Using digital ocean, we were able to fiend off attacks that were attempted onto on server
 ##NameCheap
 Our group used NameCheap to acquire the domain by which the web application can be accessed
 #Apiary.io
