@@ -225,29 +225,8 @@ dcdatabase.me/Batman_(2004_TV_Series) and you would receive information very sim
     "universes": [
       "Prime Earth"
     ]
-  }, 
-  {
-    "affiliation": null, 
-    "aliases": [
-      "Fish Mooney", 
-      "Andraste", 
-      "Subject 13", 
-      "Reanimate Test Case #13"
-    ], 
-    "alignment": "Bad", 
-    "creators": [
-      "Bruno Heller"
-    ], 
-    "debut": "2014", 
-    "gender": "Female", 
-    "identity": "Public Identity", 
-    "image": "http://vignette3.wikia.nocookie.net/marvel_dc/images/c/c5/Fish_Mooney_%28Gotham%29.jpg/revision/latest?cb=20140922213757", 
-    "real_name": "Maria Mercedes Mooney", 
-    "title": "Maria Mooney (Gotham)", 
-    "universes": [
-      "Gotham (TV Series)"
-    ]
   }
+
 ]
  ```
 
