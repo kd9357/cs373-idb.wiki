@@ -50,5 +50,5 @@ Rising senior at UT. I play games, cook, code, draw, and sleep for about 90% of 
 ###If you would like to visit the website from here
 [Please Click Here](http://dcdatabase.me/)
 
-
+This is the link to the the front page of the website. If you would like to navigate to other forms of the website, please use the navigation bar that is located on the top of the web page. From there, you can go to other models or the about page. 
 
