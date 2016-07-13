@@ -125,6 +125,10 @@ os.system("git pull origin master")
 ```
 
 
+# Part Five: Rest of Hosting
+
+Between Phase one and phase two, we have kept the initial apache configurations but we have changed the way flask is routing the files . This can be viewed in the back-in and front end files
+
 
 
 
