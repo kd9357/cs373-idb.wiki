@@ -70,36 +70,37 @@ class CharacterList(Resource):
 For the first example, this API call when responded will return the information about all articles or items in that specific category you have specified. Suppose that you wanted to get all of the television shows that are currently displayed on the site, you would go to https://dcdatabase.me/shows and as a response you would receive back a json object that looks like this, for example
 
 
-> [
->   {
->     "creators": null, 
->     "featured_characters": "[u'Stephen Amell']", 
->     "first_air_date": "October 10 2012", 
->     "image": "http://vignette3.wikia.nocookie.net/video151/images/9/95/Arrow_Fan_Brain_-_Blind_Spot_Trivia/revision/latest?cb=20140123200110", 
->     "last_air_date": null, 
->     "running_time": null, 
->     "title": "Arrow (TV Series)"
->   }, 
->   {
->     "creators": "[u'Greg Berlanti']", 
->     "featured_characters": "[u'Flash']", 
->     "first_air_date": "October 7th 2014", 
->     "image": "http://vignette3.wikia.nocookie.net/video151/images/e/e4/The_Flash_-_SDCC_Fan_Reaction/revision/latest?cb=20140724180018", 
->     "last_air_date": null, 
->     "running_time": null, 
->     "title": "The Flash (2014 TV Series)"
->   }, 
->   {
->     "creators": "[u'Sam Register', u'Glen Murakami', u'Warner Bros. Entertainment', u'Inc.', u'Sander Schwartz']", 
->     "featured_characters": "[u'Unknown']", 
->     "first_air_date": "July 19 2003", 
->     "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/f/fe/Teen_Titans_animated_1.JPG/revision/latest?cb=20060326050526", 
->     "last_air_date": "January 16 2006", 
->     "running_time": "22 min.", 
->     "title": "Teen Titans (TV Series)"
->   }, 
-> .... ]
-
+ ```json
+ [
+   {
+     "creators": null, 
+     "featured_characters": "[u'Stephen Amell']", 
+     "first_air_date": "October 10 2012", 
+     "image": "http://vignette3.wikia.nocookie.net/video151/images/9/95/Arrow_Fan_Brain_-_Blind_Spot_Trivia/revision/latest?cb=20140123200110", 
+     "last_air_date": null, 
+     "running_time": null, 
+     "title": "Arrow (TV Series)"
+   }, 
+   {
+     "creators": "[u'Greg Berlanti']", 
+     "featured_characters": "[u'Flash']", 
+     "first_air_date": "October 7th 2014", 
+     "image": "http://vignette3.wikia.nocookie.net/video151/images/e/e4/The_Flash_-_SDCC_Fan_Reaction/revision/latest?cb=20140724180018", 
+     "last_air_date": null, 
+     "running_time": null, 
+     "title": "The Flash (2014 TV Series)"
+   }, 
+   {
+     "creators": "[u'Sam Register', u'Glen Murakami', u'Warner Bros. Entertainment', u'Inc.', u'Sander Schwartz']", 
+     "featured_characters": "[u'Unknown']", 
+     "first_air_date": "July 19 2003", 
+     "image": "http://vignette2.wikia.nocookie.net/marvel_dc/images/f/fe/Teen_Titans_animated_1.JPG/revision/latest?cb=20060326050526", 
+     "last_air_date": "January 16 2006", 
+     "running_time": "22 min.", 
+     "title": "Teen Titans (TV Series)"
+   }, 
+ .... ]
+ ```
 
 , where inside the json object is detailed information about each television show that is on the wiki at the moment. To get the a certain character's information, you would first pull the json file from our webpage and then parse the json, by going through the list and using the keys inside the dictionary to get what information you want. For example, if you wanted to get all the running times to compare them, you would go through each of the dictionaries in the list and use the key ['running_time'] for access to each.
 There is currentally six pages on the database for each model, shows, characters,teams,comics, movies,and creators.
