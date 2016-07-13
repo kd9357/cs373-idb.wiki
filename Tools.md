@@ -29,7 +29,9 @@ We also used css to help align the headers and titles on the webpage. This is us
 }
 ```
 
-Then, for bootstrap we use the following bootstrap for most of the sites can be found in cs373-idb/blob/webbranch/models/js/bootstrap.min.js .
+Then, for bootstrap we use the following bootstrap for most of the sites can be found in 
+
+> cs373-idb/blob/webbranch/models/js/bootstrap.min.js .
 
 ##HTML and Javascript
 Our front end files were written in a contribution of html and angular JS. In order to do this , we have a static html format that each page will follow, but then each of the pages will have specific information that is loaded into the pages using angulasJS. An example is shown below
