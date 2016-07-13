@@ -34,7 +34,8 @@ api.add_resource(TeamsUpdate, '/teams/<string:id>.json')
 api.add_resource(ShowsUpdate, '/shows/<string:id>.json')
 api.add_resource(MoviesUpdate, '/movies/<string:id>.json')
 api.add_resource(ComicsUpdate, '/comics/<string:id>.json')
-api.add_resource(CreatorsUpdate, '/creators/<string:id>.json')
+api.add_resource(CreatorsUpdatget any of the six models inside of the database using
+> select e, '/creators/<string:id>.json')
 
 if __name__ == "__main__":
     app.run()
@@ -148,9 +149,12 @@ After this , the database which we created will then be populated with six diffe
 ###How to access the database inside of the server
 In order to access the database inside of the server, first you have to change user to postgres. Then, inside of postgres, you then access the database using
 *  psql dcdatabase
+
 which will then give you access to the database. 
 Then, you can get any of the six models inside of the database using
+
 > select * from {categories};
+
 Which return the table for that character.
 
 ##Python
