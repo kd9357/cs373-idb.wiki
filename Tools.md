@@ -209,31 +209,102 @@ Example routing
  if __name__ == "__main__":
      app.run()
 ```
-##SQLAlchemy
-We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. Example code using SQLAlchemy can be shown below
-
+##SQLAlchemy and postgresql
+We used SQLAlchemy in our project as a SQL like structure in python, in order to store and easily access the various attributes and the models themselves for the project. This structure made it very easy to map our models and attributes to a database in python. In order to use sql alchemy, first we had to create the database. Using a user called postgres on the server, we then created a database called dcdatabase on the server. We then created a public schema for the database. Then, using python, we crate all of the tables and attributes in the database
 ```python
-  __tablename__ = 'characters'
+engine = create_engine('postgresql://postgres:psql@localhost:5432/dcdatabase')
+metadata = MetaData()
+comics = Table('comics',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('locations',postgresql.ARRAY(String)),
+	Column('release_date',String),
+	Column('featured_characters',postgresql.ARRAY(String)),
+	Column('creators',postgresql.ARRAY(String)),schema=None
+	)
+characters = Table('characters',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('universes',postgresql.ARRAY(String)),
+	Column('gender',String),
+	Column('aliases',postgresql.ARRAY(String)),
+	Column('creators',postgresql.ARRAY(String)),
+	Column('identity',String),
+	Column('real_name',String),
+	Column('debut',String),
+	Column('affiliation',postgresql.ARRAY(String)),
+	Column('alignment',String),schema=None
+	)
+teams = Table('teams',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('universes',postgresql.ARRAY(String)),
+	Column('creators',postgresql.ARRAY(String)),
+	Column('identity',String),
+	Column('status',String),
+	Column('debut',String),
+	Column('team_leaders',postgresql.ARRAY(String)),
+	Column('enemies',postgresql.ARRAY(String)),
+	Column('release_date',String),schema=None
+	)
+movies = Table('movies',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('creators',postgresql.ARRAY(String)),
+	Column('featured_characters',postgresql.ARRAY(String)),
+	Column('running_time',String),
+	Column('budget',String),
+	Column('release_date',String),schema=None
+	)
 
-  id = Column(db.Integer, primary_key=True)
-  name = db.Column(db.String(50))
-  alias = db.Column(db.String(50))
-  image = db.Column(db.String(250))
-  alignment = db.Column(db.String(50))
-
+shows = Table('shows',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('creators',postgresql.ARRAY(String)),
+	Column('running_time',String),
+	Column('first_air_date',String),
+	Column('featured_characters',postgresql.ARRAY(String)),
+	Column('last_air_date',String),schema=None
+	)
+creators = Table('creators',metadata, 
+	Column('title',String,primary_key=True),
+	Column('image',String),
+	Column('employers',postgresql.ARRAY(String)),
+	Column('job_titles',postgresql.ARRAY(String)),
+	Column('gender',String),
+	Column('birth_date',String),
+	Column('first_publication',String),schema=None
+	)
+metadata.create_all(engine)
+conn = engine.connect()
 ```
+This will create each of the tables in the postgresql database with the attributes for each category. then, after our parser gets the data from the API we use we then insert the the data into the tables using key name relations.
+
+and example is shown below
+```python
+ins = comics.insert().values(title=database.get('Title'), image=database.get('Picture'),locations=database.get('Location'), release_date = database.get('Publication'), featured_characters = database.get('Featured Characters'), creators= database.get("Creators"))
+```
+
+After this , the database which we created will then be populated with six different table, each of which contain many rows of attributes based a primary key title.
+
 ##Python
-Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly
+Our group used python to write some of the classes and functions that were used in the process of making the website, including creating the Models.py, App.py, and the parser which was used in making the databases above. Finally, our unit tests which were used to check to make sure the website and the database ( accessing and creation) were running correctly and smoothly
 
 Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests
 ```python
-def test_character_1(self):
-		c = Character.query.filter_by("Bruce Wayne")
-		self.assertEqual (c.name, "Bruce Wayne")
-		self.assertEqual (c.alias, "Batman")
-		self.assertEqual (c.alignment, "Good")
-		self.assertEqual (c.creators, 2)
-		self.assertEqual (c.affiliation, 6)
+
+    def test_character_1(self):
+        c = Characters.query.filter_by(title = "Batman (Bruce Wayne)").first()
+        self.assertEqual(c.real_name, "Bruce Wayne")
+        self.assertEqual(c.gender, "Male")
+        self.assertEqual(c.alignment, "Good")
+        self.assertEqual(c.debut, "1986")
+        self.assertEqual(c.identity, "Secret Identity")
+        self.assertEqual(c.creators, ["Bob Kane", "Bill Finger"])
+        self.assertEqual(c.universes, ["New Earth"])
+        self.assertEqual(c.aliases, ["Batman", "Insider", "Matches Malone", "Robin"])
+        self.assertEqual(c.affiliation,  ['Batman Family', 'Justice League' , 'Batman Incorporated', 'Outsiders','Wayne Enterprises', \
+            'Club of Heroes', 'formerly White Lantern Corps', 'Sinestro Corps'])
 ```
 
 #Other
