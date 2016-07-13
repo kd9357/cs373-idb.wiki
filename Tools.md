@@ -4,11 +4,76 @@ Bootstrap is a combination of javascript,html, and css code designed to help bui
 ##Javascript
 Our group used javascript libraries, such as AngularJS and JQuery, to add dynamic or client side behavior to html pages. The libraries for javascript we used helped us create the html pages in a much simpilier and faster way then it would have using html.
 ##HTML
-Our front end files are written in html, which is a standard mark up that is used to create web pages. This along with bootstrap and javascript help create the web page that the user will see.
-Example web page using bootstrap, HTML, and javascript
+Our front end files were written in a contribution of html and angular JS. In order to do this , we have a static html format that each page will follow, but then each of the pages will have specific information that is loaded into the pages using angulasJS. An example is shown below
 ```HTML
+<link href="static/css/character.css" rel="stylesheet" type="text/css">
+    <div class="chara-container container">
+        <div class="chara-header">
+        <div class = "row">
+            <div class="col-md-3">
+            <img class = "img-rounded" src = "{{image}}">
+            </div>
 
+            <div class="col-md-2"></div>
+            <div class="col-md-4">
+            <div class="chara-name"><b>{{name}}</b></div>
+            <table class="table">
+                <tr>
+                    <th>Real Name</th>
+                    <th>
+                        <p>{{reallyName}}</p>
+                    </th>
+                </tr>
+                <tr>
+                    <th>Gender</th>
+                    <th>
+                        <p>{{gender}}</p>
+                    </th>
+                </tr>
+                <tr>
+                    <th>Allignment</th>
+                    <th>
+                        <p>{{allignment}}</p>
+                    </th>
+                </tr>
+
+            </table>
+            <div class="panel panel-default">
+               <div class="panel-heading"><b>Affiliates</b></div>
+                <a ng-repeat="team in affiliation" href = "/#/teams/{{team}}">
+                <p>{{team}}</p>
+                </a>
+            </div>
+             <div class="panel panel-default">
+              <div class="panel-heading"><b>Creator</b></div>
+                	<a ng-repeat="creator in creators" href = "/#/creators/{{creator}}">
+                	<p>{{creator}}</p>
+                	</a>
+            </div>
+            <div class="panel panel-default">
+               <div class="panel-heading"><b>Aliases</b></div>
+                <a ng-repeat="ally in aliases" href = "/#/characters/{{ally}}">
+                <p>{{ally}}</p>
+                </a>
+            </div>
+           </div>
+       </div>
+       </div>
+     </div>
 ```
+Where for each page, the information inside of {{}} is loaded from the database and put into the html page as described. 
+
+Then, for the dynamic category for each table, we then use angularJS modules to make the tables, using the following piece of code in the controller module
+```HTML
+var app = angular.module('dcdatabase', [
+    'ngTouch',
+    'ui.grid',
+    'ui.router',
+    'ui.grid.pagination'   
+])
+```
+
+
 
 #Back End
 
