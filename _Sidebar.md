@@ -45,6 +45,9 @@
 * [Other Models](https://github.com/kd9357/cs373-idb/wiki/Models#the-other-models)
 
 [Tools](https://github.com/kd9357/cs373-idb/wiki/Tools)
-* [Front End](https://github.com/kd9357/cs373-idb/wiki/Tools#front-end)
-* [Back End](https://github.com/kd9357/cs373-idb/wiki/Tools#back-end)
-* [Other Tools](https://github.com/kd9357/cs373-idb/wiki/Tools#other)
+* [Bootstrap/CSS](https://github.com/kd9357/cs373-idb/wiki/Tools#bootstrap-and-css)
+* [Html and Javscript](https://github.com/kd9357/cs373-idb/wiki/Tools#html-and-javascript)
+* [Flask] (https://github.com/kd9357/cs373-idb/wiki/Tools#flask)
+* [SQLAlchemy and postgresql] (https://github.com/kd9357/cs373-idb/wiki/Tools#flask)
+* [Python] (https://github.com/kd9357/cs373-idb/wiki/Tools#python)
+* [Other] (https://github.com/kd9357/cs373-idb/wiki/Tools#other)
