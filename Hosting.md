@@ -129,6 +129,8 @@ os.system("git pull origin master")
 
 Between Phase one and phase two, we have kept the initial apache configurations but we have changed the way flask is routing the files . This can be viewed in the back-in and front end files
 
+We have also set up, because our server was attacked, an ip banning system using fail2ban which will block ip's if they get the password wrong more then 3 times in a row.
+
 
 
 
