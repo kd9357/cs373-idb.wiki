@@ -258,8 +258,7 @@ Our group used python to write some of the classes and functions that were used 
 In unit tests, we used python and sqlalchemy/postgresql in order to test to see that the database populated its values with the correct values. An example is shown below
 
 ###Unit Tests
-Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests, by querying the database and seeing that the information stored is correct.
-Examples of the following commands are shown below
+Example unit tests: Checks to see if you can correctly create, store, insert, and then delete values from a database by making a database and that it all works in the correct order.
 
 Making 
 ```python
