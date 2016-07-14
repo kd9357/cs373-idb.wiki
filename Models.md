@@ -17,7 +17,7 @@ The first model that is in the database is the character model. This model descr
 *     aliases
 *     creators
 *     identity
-*     real_name 
+*     real name 
 *     debut 
 *     affiliation 
 *     alignment
@@ -34,9 +34,9 @@ The second model that is in the database is the comic model. This model describe
 
 * image
 * title
-* release_date
+* release date
 * locations
-* featured_characters
+* featured characters
 * creators
 
 Where the primary key would be the title of the comic. 
