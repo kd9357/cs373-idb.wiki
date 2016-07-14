@@ -17,6 +17,7 @@
 * [How API works](https://github.com/kd9357/cs373-idb/wiki/Design#how-the-api-will-work)
 * [Example Call One](https://github.com/kd9357/cs373-idb/wiki/Design#first-example-call)
 * [Example Call Two](https://github.com/kd9357/cs373-idb/wiki/Design#second-example-call)
+* [Api Return Values](https://github.com/kd9357/cs373-idb/wiki/Design#what-the-api-will-return-inside-of-the-json-file)
 * [Bad Call Example](https://github.com/kd9357/cs373-idb/wiki/Design#bad-call)
 * [Summary](https://github.com/kd9357/cs373-idb/wiki/Design#final-summary)
 
@@ -26,6 +27,7 @@
 * [Part Two](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-two-our-group-website)
 * [Part Three](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-three-going-through-the-basic-template)
 * [Part Four](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-four-further-changes)
+* [Part Five](https://github.com/kd9357/cs373-idb/wiki/Hosting#part-five-rest-of-hosting)
 
 
 [Models](https://github.com/kd9357/cs373-idb/wiki/Models)
