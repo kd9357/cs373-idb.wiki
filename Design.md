@@ -232,15 +232,20 @@ dcdatabase.me/Batman_(2004_TV_Series) and you would receive information very sim
  ```
 
 This data will be the same as the data from the same as the data from the full categories page, except this time it return data from only a singular source, so you can pull specific data if needed.
+#What the API will return inside of the json file
 
+Right now, there are two types of returns in the dictionary format exist. The first is a string. This means that some of the values in the return will return key:value, where value is a string. Then, the second type of return is a an array of strings. 
+
+Because of the way the website we got the data is set up, some of the attributes that exist for some of the models on the website do not exist for other articles of the same model for that website.Because of that, whenever you get an article that has some of these bad attributes, the database we created does not have the values that you are expected to get back in a return. As a result, we added two things for each of the types, string and string array that you might get back. If an attribute is a string and the database does not have that value, you will get back an 'Not available' string to indicate this. If you are expecting an array, you will get back an array is like the following ['Not available']. This ensures you are able to determine if the attribute exists very easily.
+ 
 #Bad Call
 When an attempt to access a page or url that does not exist on the website in an API call, the webpage will return an empty json file with no dictionaries. Such a file will look like the one located below
 
-> [
+> {
 >
-> ]
+> }
 
-This means that any program or user that is expecting an json file back will not be deterred by a 404 page or any other possible data that might cause errors.
+This means that any program or user that is expecting an json file back will not be deterred by a 404 page or any other possible data that might cause errors, and that you can determine if something has json by just accessing the web page.
 
 #Final Summary
 
