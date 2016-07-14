@@ -1,6 +1,6 @@
 #UML Structure of the Model
 
-![](http://yuml.me/b506efc1)
+![](yuml.me/ca1cb4df)
 
 ##Starting Database Structures
 Right now, at the end of phase two, our database has six models that are used as relations and models for the website and the database. These six models are comics, shows, movies, characters, creators, and teams in the DC Universe. As shown below, there are a lot of overlap between the different models. We will go into detail about each particular model and its structure below.
@@ -32,12 +32,12 @@ For the Teams and Creators class, this is also the same. Each character could ha
 
 The second model that is in the database is the comic model. This model describes a Comic, or a cartoon like story written and produced for people to read and enjoy. The Comic model can have, but does not have to include the following attributes
 
-image
-title
-release_date
-locations
-featured_characters
-creators
+* image
+* title
+* release_date
+* locations
+* featured_characters
+* creators
 
 Where the primary key would be the title of the comic. 
 
@@ -102,8 +102,8 @@ The sixth model that is in the database is the Creator model. This model describ
 * first publication
 * employers
 * title
-
-Where the creators title would be the primary key. The creator has a one to many relation with Comics and Movies class, because in the current creator only stores the first Comic or Movie it worked on.
+* creations
+Where the creators title would be the primary key. The creator has a one to many relation with Comics and Movies class, because in the current creator only stores the first Comic or Movie it worked on. It also has a many to many relation with characters, as multiple characters can be made by the same creator, and multiple creators can work on the same character
 
 ### The Other models
 
