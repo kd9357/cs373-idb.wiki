@@ -8,9 +8,11 @@ Right now, at the end of phase two, our database has six models that are used as
 
 ### Model One: Characters
 
+![](http://yuml.me/ccf4ea2c)
+
 The first model that is in the database is the character model. This model describes a Character, or the role someone is playing in a certain Universe. The Character model can have, but does not have to include the following attributes
 
-* title 
+*     title 
 *     image 
 *     universes 
 *     gender
@@ -29,6 +31,8 @@ For the characters class, the characters has a many to many relationship with it
 For the Teams and Creators class, this is also the same. Each character could have multiple teams and creators while each Team and Creator could contain multiple characters as well.
 
 ### Model Two: Comics
+
+![](http://yuml.me/080414f0)
 
 The second model that is in the database is the comic model. This model describes a Comic, or a cartoon like story written and produced for people to read and enjoy. The Comic model can have, but does not have to include the following attributes
 
@@ -49,6 +53,8 @@ Due the fact that each the relationship between the comics, creators,and charact
 
 ### Model Three: Teams
 
+![](http://yuml.me/58a6a2fa)
+
 The third model that is in the database is the Team model. This model describes a Team, or a group of characters in an reality that combine forces to complete some task(s). The Team model can have, but does not have to include the following attributes
 
 * title
@@ -65,6 +71,10 @@ Where the primary key would be the title of the team or the team name.
 The teams model/ relation shares a many to many model with creators,teams, characters,with the same reasoning as stated above ( Each team can have multiple characters and creators, and each team can be linked with multiple other teams, and vice versa).
 
 ### Model Four: Shows
+
+![](http://yuml.me/1bc1b228)
+
+
 The fourth model that is in the database is the Shows model. This model describes a Show, or a production on television involving the universe. The Shows model can have, but does not have to include the following attributes
 
 * image
@@ -79,6 +89,9 @@ Where the primary key would be the title of the show
 The show model has a many to many relationship with the characters and creators models, for the reasons stated above ( a show can have multiple of each, and the creators and characters can be in multiple shows)
 
 ### Model Five: Movie
+
+![](http://yuml.me/63402631)
+
 The fifth model that is in the database is the Movie model. This model describes a Movie, or a movie that was made about something involving the DC universe. Much like the Show model, The Movie model can have, but does not have to include the following attributes
 
 * image
@@ -93,6 +106,9 @@ Where the primary key is the title. The movie model has a many to many model wit
 
 
 ### Model Six: Creators
+
+![](http://yuml.me/d0048ab4)
+
 The sixth model that is in the database is the Creator model. This model describes a Creator, or a person who was involving in the production or making of the five models above. These can range from directors of a movie to an inker of a  single comic book. The creators model can have , but is to limited to the following attributes
 
 * image
