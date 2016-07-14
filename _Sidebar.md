@@ -11,6 +11,8 @@
 * [Use Cases](https://github.com/kd9357/cs373-idb/wiki/Introduction#use-cases)
 
 
+[Dead Links](https://github.com/kd9357/cs373-idb/wiki/Dead-Links-on-WebPage)
+
 [Design](https://github.com/kd9357/cs373-idb/wiki/Design#)
 
 * [Phase One](https://github.com/kd9357/cs373-idb/wiki#if-you-would-like-to-visit-the-website-from-here)
