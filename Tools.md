@@ -258,23 +258,46 @@ Our group used python to write some of the classes and functions that were used 
 In unit tests, we used python and sqlalchemy/postgresql in order to test to see that the database populated its values with the correct values. An example is shown below
 
 ###Unit Tests
-Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests, by querying the database and seeing that the information stored is correct
+Example unit tests: Checks to see if the database stores the correct information for Bruce Wayne using python and unit tests, by querying the database and seeing that the information stored is correct.
+Examples of the following commands are shown below
+
+Making 
 ```python
+#Connecting and removing all tables 
 
-    def test_character_1(self):
-        c = Characters.query.filter_by(title = "Batman (Bruce Wayne)").first()
-        self.assertEqual(c.real_name, "Bruce Wayne")
-        self.assertEqual(c.gender, "Male")
-        self.assertEqual(c.alignment, "Good")
-        self.assertEqual(c.debut, "1986")
-        self.assertEqual(c.identity, "Secret Identity")
-        self.assertEqual(c.creators, ["Bob Kane", "Bill Finger"])
-        self.assertEqual(c.universes, ["New Earth"])
-        self.assertEqual(c.aliases, ["Batman", "Insider", "Matches Malone", "Robin"])
-        self.assertEqual(c.affiliation,  ['Batman Family', 'Justice League' , 'Batman Incorporated', 'Outsiders','Wayne Enterprises', \
-            'Club of Heroes', 'formerly White Lantern Corps', 'Sinestro Corps'])
+conn = sqlite3.connect('test.db')
+	conn.execute("DROP TABLE IF EXISTS Creators")
+	conn.execute("DROP TABLE IF EXISTS Teams")
+	conn.execute("DROP TABLE IF EXISTS Comics")
+	conn.execute("DROP TABLE IF EXISTS Movies")
+	conn.execute("DROP TABLE IF EXISTS Shows")
+	conn.execute("DROP TABLE IF EXISTS Characters")
+
+    
 ```
+```python
+#Creating an example table
 
+	conn.execute('''CREATE TABLE Creators
+	   (title 		  Text  PRIMARY KEY     NOT NULL,
+	   birth_date         TEXT   ,
+	   first_publication, 		Text  )''')
+    
+```
+```python
+#Connecting to the database and testing added values 
+
+	conn = sqlite3.connect('test.db')
+		conn.execute("INSERT INTO Creators (title,birth_date,first_publication) VALUES ( 'William Moulton Marston','May 9th 1893','All-Star Comics #8' )")
+		capt  = conn.execute("SELECT * from Creators")
+		co = capt.fetchone() 
+		self.assertEqual(co[0], 'William Moulton Marston')
+		self.assertEqual(co[1], "May 9th 1893")
+		self.assertEqual(co[2], "All-Star Comics #8")
+		conn.execute("DELETE from Creators")
+		conn.commit()
+		conn.close() 
+```
 
 ###API to database
 We also used python as the main parser for getting all of the information for the api calls. 
