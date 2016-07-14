@@ -1,6 +1,6 @@
 #UML Structure of the Model
 
-![](yuml.me/ca1cb4df)
+![](http://yuml.me/ca1cb4df)
 
 ##Starting Database Structures
 Right now, at the end of phase two, our database has six models that are used as relations and models for the website and the database. These six models are comics, shows, movies, characters, creators, and teams in the DC Universe. As shown below, there are a lot of overlap between the different models. We will go into detail about each particular model and its structure below.
