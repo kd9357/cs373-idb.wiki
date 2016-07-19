@@ -53,4 +53,5 @@
 * [Flask] (https://github.com/kd9357/cs373-idb/wiki/Tools#flask)
 * [SQLAlchemy and postgresql] (https://github.com/kd9357/cs373-idb/wiki/Tools#flask)
 * [Python] (https://github.com/kd9357/cs373-idb/wiki/Tools#python)
+* [Plan-It Poker] (https://github.com/kd9357/cs373-idb/wiki/Tools#plan-it-poker)
 * [Other] (https://github.com/kd9357/cs373-idb/wiki/Tools#other)
