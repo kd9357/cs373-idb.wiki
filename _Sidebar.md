@@ -11,7 +11,9 @@
 * [Use Cases](https://github.com/kd9357/cs373-idb/wiki/Introduction#use-cases)
 
 [Search Function] (https://github.com/kd9357/cs373-idb/wiki/Searching-of-our-Website)
+
 [Downing.Rocks API use] (https://github.com/kd9357/cs373-idb/wiki/Use-of-Downing.Rocks-API)
+
 [Dead Links](https://github.com/kd9357/cs373-idb/wiki/Dead-Links-on-WebPage)
 
 [Design](https://github.com/kd9357/cs373-idb/wiki/Design#)
