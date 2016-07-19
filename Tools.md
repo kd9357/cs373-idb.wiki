@@ -322,6 +322,11 @@ _thread.start_new_thread(read_url, (url,))
 where it creates a new thread to read the data from the url and store it for future use
 ###Other uses of python
 We also used python in other various aspects of the building of this website, including the founding of an api, and many other things
+
+#Plan it Poker 
+
+<insert here>
+
 #Other
 ##Digital Ocean
 Our group used Digital Ocean to host and manage the web application and its environments. Using digital ocean, we were able to fiend off attacks that were attempted onto on server
