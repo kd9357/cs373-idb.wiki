@@ -327,61 +327,61 @@ We also used python in other various aspects of the building of this website, in
 We scored each story with each unit being an half an hour. So an average score of 6 would an estimated time of 3 hours.
 **Story 1:** Implement the RESTful API that returns information about a model in JSON format
 
-**Estimated Time:**
+**Estimated Time:** 5
 
 **Actual Time:** 3
 
 **Story 2:** Create table pages that list out all of the instances of a model, paginated and sortable.
 
-**Estimated Time:**
+**Estimated Time:** 2
 
 **Actual Time:** 1.5
 
 **Story 3:** Create pages for each individual instance of a given model, listing out the details and attributes of the particular instance.
 
-**Estimated Time:**
+**Estimated Time:** 4
 
 **Actual Time:** 1.5
 
 **Story 4:** Create an about page that holds information of all the team members, links to auxiliary information, and a button to run unit tests.
 
-**Estimated Time:**
+**Estimated Time:** 0
 
 **Actual Time:** 1
 
 **Story 5:** Create a splash page and functioning carousel that represents the site.
 
-**Estimated Time:**
+**Estimated Time:** 2
 
 **Actual Time:** 2
 
 **Story 6:** Create a functioning navbar that collapses when re-sized and looks good on mobile devices
 
-**Estimated Time:**
+**Estimated Time:** 3
 
 **Actual Time:** 1
 
 **Story 7:** Order the search results to list AND results first, and then OR results
 
-**Estimated Time:**
+**Estimated Time:** 0
 
 **Actual Time:** 2
 
 **Story 8:** Paginate the search results, where at most 10 results are displayed on a single page at a time.
 
-**Estimated Time:**
+**Estimated Time:** 3
 
 **Actual Time:** .5
 
 **Story 9:** Implement another team's API and create a visualization using d3.js to display the information in an interesting way.
 
-**Estimated Time:**
+**Estimated Time:** 4
 
 **Actual Time:** 3
 
 **Story 10:** Implement search functionality to allow users to search all of the models and their attributes.
 
-**Estimated Time:**
+**Estimated Time:** 10
 
 **Actual Time:** 10
 
