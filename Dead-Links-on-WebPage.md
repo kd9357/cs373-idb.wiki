@@ -1,1 +1,7 @@
 Because we got our data from a wiki API, that relies on user and hard coded information, some of the links that we may have on our site will not link to anything, or be dead. Because of this, when this occurs, it will try to link to a page that does not exist. Right now , if you try to access one of these pages, you will not go to the link and stay on the page. This is intended, and not a product of your computer or system lagging. Thank you.
+
+
+
+#The size of the database
+
+Another thing that happens right now is that the database we get information from is very large, with 100,000+ articles on that database and linked to by other models. Because of this, we not able to store the full database on our website without slow load times, so we decided to take a fraction of the database. But, because of this, there are also many dead links because , although the related information is correctly linked, our database does not hold all of the articles because of the sure size of the actual database. We added a 404 page if this occurs, and if the link is in our database it will link correctly, but all links that aren't in our database will not link correctly. We hope you understand and take this into consideration.
