@@ -1,1 +1,1 @@
-write here
+We are utilizing [SQLAlchemy-Searchable](https://sqlalchemy-searchable.readthedocs.io/en/latest/index.html) to implement our search functionality. This plugin required us to add a TSVector type to models.py, and add triggers to our relations. Unfortunately, arrays can not be searchable easily, and so things like different aliases, lists of creators, and so on cannot be searched for. However, all of the other attributes can be queried for, and 
