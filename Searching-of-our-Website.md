@@ -5,3 +5,14 @@ We use angularJS to inject the search results into the table, allowing it to be 
 
 # Back End
 We are utilizing [SQLAlchemy-Searchable](https://sqlalchemy-searchable.readthedocs.io/en/latest/index.html) to implement our search functionality. This module required us to add a TSVector type to models.py under the column search_vector, and add triggers to our relations. The triggers run as the database is updated and splits the information into tokens so that it is easily searched and indexed inside of the database. Unfortunately, arrays can not be searched with the SQLAlchemy framework, and so things like different aliases, lists of creators, and so on cannot be searched for. However, all of the other attributes can be queried for, and filtered to find the match that you want. The search returns the entire row of where the search is queried.
+
+
+
+# And/Or Search
+
+As of now, the page itself does not display both and or. But, you can establish in the search parameters if you want "and" or "or" by putting "", "and" or "or" in the words.
+
+For example, if you want anyone named "bruce" or "wayne", then you search "bruce or wayne".
+If you want anyone named "bruce wayne", you would type "bruce and wayne" or "bruce wayne".
+
+That is how our search works.
