@@ -324,8 +324,65 @@ where it creates a new thread to read the data from the url and store it for fut
 We also used python in other various aspects of the building of this website, including the founding of an api, and many other things
 
 #Plan it Poker 
+**Story 1:**
 
-<insert here>
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 2:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 3:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 4:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 5:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 6:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 7:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 8:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 9:**
+
+**Estimated Time:**
+
+**Actual Time:**
+
+**Story 10:**
+
+**Estimated Time:**
+
+**Actual Time:**
 
 #Other
 ##Digital Ocean
