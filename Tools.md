@@ -324,65 +324,66 @@ where it creates a new thread to read the data from the url and store it for fut
 We also used python in other various aspects of the building of this website, including the founding of an api, and many other things
 
 #Plan it Poker 
-**Story 1:**Implement the RESTful API that returns information about a model in JSON format
+We scored each story with each unit being an half an hour. So an average score of 6 would an estimated time of 3 hours.
+**Story 1:** Implement the RESTful API that returns information about a model in JSON format
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 3
 
-**Story 2:**Create table pages that list out all of the instances of a model, paginated and sortable.
-
-**Estimated Time:**
-
-**Actual Time:**
-
-**Story 3:**Create pages for each individual instance of a given model, listing out the details and attributes of the particular instance.
+**Story 2:** Create table pages that list out all of the instances of a model, paginated and sortable.
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 1.5
 
-**Story 4:**Create an about page that holds information of all the team members, links to auxiliary information, and a button to run unit tests.
-
-**Estimated Time:**
-
-**Actual Time:**
-
-**Story 5:**Create a splash page and functioning carousel that represents the site.
+**Story 3:** Create pages for each individual instance of a given model, listing out the details and attributes of the particular instance.
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 1.5
 
-**Story 6:**Create a functioning navbar that collapses when re-sized and looks good on mobile devices
-
-**Estimated Time:**
-
-**Actual Time:**
-
-**Story 7:**Order the search results to list AND results first, and then OR results
+**Story 4:** Create an about page that holds information of all the team members, links to auxiliary information, and a button to run unit tests.
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 1
 
-**Story 8:**Paginate the search results, where at most 10 results are displayed on a single page at a time.
-
-**Estimated Time:**
-
-**Actual Time:**
-
-**Story 9:**Implement another team's API and create a visualization using d3.js to display the information in an interesting way.
+**Story 5:** Create a splash page and functioning carousel that represents the site.
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 2
 
-**Story 10:**Implement search functionality to allow users to search all of the models and their attributes.
+**Story 6:** Create a functioning navbar that collapses when re-sized and looks good on mobile devices
 
 **Estimated Time:**
 
-**Actual Time:**
+**Actual Time:** 1
+
+**Story 7:** Order the search results to list AND results first, and then OR results
+
+**Estimated Time:**
+
+**Actual Time:** 2
+
+**Story 8:** Paginate the search results, where at most 10 results are displayed on a single page at a time.
+
+**Estimated Time:**
+
+**Actual Time:** .5
+
+**Story 9:** Implement another team's API and create a visualization using d3.js to display the information in an interesting way.
+
+**Estimated Time:**
+
+**Actual Time:** 3
+
+**Story 10:** Implement search functionality to allow users to search all of the models and their attributes.
+
+**Estimated Time:**
+
+**Actual Time:** 10
 
 #Other
 ##Digital Ocean
