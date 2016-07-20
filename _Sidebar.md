@@ -14,6 +14,7 @@
 
 * [Front end](https://github.com/kd9357/cs373-idb/wiki/Searching-of-our-Website#front-end)
 * [Back end](https://github.com/kd9357/cs373-idb/wiki/Searching-of-our-Website#back-end)
+* [And Or] (https://github.com/kd9357/cs373-idb/wiki/Searching-of-our-Website#andor-search)
 
 [Downing.Rocks API use] (https://github.com/kd9357/cs373-idb/wiki/Use-of-Downing.Rocks-API)
 
