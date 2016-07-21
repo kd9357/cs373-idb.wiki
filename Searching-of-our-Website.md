@@ -10,9 +10,10 @@ We are utilizing [SQLAlchemy-Searchable](https://sqlalchemy-searchable.readthedo
 
 # And/Or Search
 
-As of now, the page itself does not display both and or. But, you can establish in the search parameters if you want "and" or "or" by putting "", "and" or "or" in the words.
+As of now, the page itself does display both "and" and "or". But, you can establish in the search parameters if you want "and" or "or" by putting "", "and" or "or" in the words.
 
-For example, if you want anyone named "bruce" or "wayne", then you search "bruce or wayne".
-If you want anyone named "bruce wayne", you would type "bruce and wayne" or "bruce wayne".
+For example, if you search bruce wayne, you will get and on bruce and wayne, and the or on bruce or wayne on the same page. If you search bruce or wayne, you will get the or result and the or result as well. 
+
+
 
 That is how our search works.
